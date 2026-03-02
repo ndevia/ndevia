@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Natalia
 
-I'm a Full Stack Developer with a strong interest in Frontend development and building complete web applications — from backend logic to user interface.
+I'm a Full Stack Developer focused on building complete web applications — from backend logic to user interface.
 
-Looking for a change in my professional path I discovered Web Development and connected immediatly with the idea of building real applications from scratch.
+While looking for a change in my professional path, I discovered web development and immediately connected with the idea of building real applications from scratch.
 
-I primarily work with JavaScript, React, Node.js and PostgreSQL, and I'm interested in developing clear, functional and well structured applications, to continue strengthening my skills through hands-on projects.
+I primarily work with JavaScript, React, Node.js, and PostgreSQL, and I'm interested in building clear, functional and well-structured applications while continuing to strengthen my skills through hands-on projects.
 
 ---
 
@@ -15,7 +15,7 @@ JavaScript · React · Node.js · Express · PostgreSQL · HTML · CSS · Git ·
 
 ## 📌 What I'm Currently Working On
 - Improving the structure and documentation of my projects  
-- Strengthening frontend best practices  
+- Deepening frontend best practices  
 - Strengthening my backend and database fundamentals  
 
 ---
@@ -26,12 +26,12 @@ I'm looking for a **Junior / Trainee Developer** opportunity where I can learn f
 ---
 
 ## 🌿 A Little More About Me
-Outside of coding, I enjoy doing crafts (specially crochet 🧶), taking care of my plants and playing video games. I enjoy learning new things and creative processes, both within and outside of code.
+Outside of coding, I love doing crafts (especially crochet 🧶), taking care of my plants and playing video games. I enjoy learning new things and creative processes, both within and outside of code.
 
 ---
 
 ## 📫 Contact
-- LinkedIn: (https://www.linkedin.com/in/natalia-devia-ulloa)
+- LinkedIn: https://www.linkedin.com/in/natalia-devia-ulloa
 
 ---
 
@@ -40,11 +40,11 @@ Outside of coding, I enjoy doing crafts (specially crochet 🧶), taking care of
 
 # 👋 Hola, soy Natalia
 
-Soy desarrolladora Full Stack con especial interés en Frontend y en la construcción de aplicaciones completas, desde la lógica del backend hasta la interfaz de usuario.
+Soy desarrolladora Full Stack enfocada en la construcción de aplicaciones completas, desde la lógica del backend hasta la interfaz de usuario.
 
 Buscando un cambio de rumbo profesional descubrí el desarrollo web y conecté inmediatamente con la idea de construir aplicaciones reales desde cero.
 
-Trabajo principalmente con JavaScript, React y Node.js y PostgreSQL, y me interesa desarrollar aplicaciones claras, funcionales y bien estructuradas, fortaleciendo mis habilidades a través de proyectos prácticos.
+Trabajo principalmente con JavaScript, React, Node.js y PostgreSQL, y me interesa desarrollar aplicaciones claras, funcionales y bien estructuradas, mientras fortalezco mis habilidades a través de proyectos prácticos.
 
 ---
 
